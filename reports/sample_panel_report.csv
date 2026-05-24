@@ -1,0 +1,2 @@
+total_connected_w,demand_load_w,total_demand_a,spare_capacity_a,panel_load_percent,phase_imbalance_percent,overloaded_circuits,warnings
+22800,14940.0,64.96,35.04,64.96,54.43,Compressor,Phase imbalance exceeds 20%; redistribute single-phase circuits. | One or more circuits exceed breaker rating.

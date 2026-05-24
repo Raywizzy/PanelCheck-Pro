@@ -1,0 +1,8 @@
+[
+  {"name": "Lighting", "phase": "L1", "breakerA": 10, "loadW": 1200, "demandPercent": 90},
+  {"name": "Socket Ring", "phase": "L2", "breakerA": 32, "loadW": 3600, "demandPercent": 55},
+  {"name": "HVAC", "phase": "L3", "breakerA": 20, "loadW": 4200, "demandPercent": 80},
+  {"name": "Pump Motor", "phase": "L1", "breakerA": 16, "loadW": 2500, "demandPercent": 75},
+  {"name": "Workshop Outlets", "phase": "L2", "breakerA": 32, "loadW": 5200, "demandPercent": 60},
+  {"name": "Compressor", "phase": "L3", "breakerA": 25, "loadW": 6100, "demandPercent": 85}
+]
